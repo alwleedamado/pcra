@@ -1,0 +1,14 @@
+{
+  "name": "@pcra/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "pcra": "src/index.ts"
+  },
+  "dependencies": {
+    "@pcra/core": "workspace:*",
+    "@pcra/engine": "workspace:*",
+    "@pcra/generator-vue": "workspace:*",
+    "@pcra/generator-express": "workspace:*"
+  }
+}

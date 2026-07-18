@@ -1,0 +1,14 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": ["src/**/*.ts", "../../types/node-shim.d.ts"],
+  "references": [
+    { "path": "../core" },
+    { "path": "../engine" },
+    { "path": "../generator-vue" },
+    { "path": "../generator-express" }
+  ]
+}

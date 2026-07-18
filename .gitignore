@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-mobile/
+dist-desktop/
+packages/*/dist/
+examples/dist-types/
+**/tsconfig.tsbuildinfo
+.pnpm-store/

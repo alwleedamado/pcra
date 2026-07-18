@@ -1,0 +1,12 @@
+{
+  "files": [],
+  "references": [
+    { "path": "packages/core" },
+    { "path": "packages/kernel" },
+    { "path": "packages/engine" },
+    { "path": "packages/generator-vue" },
+    { "path": "packages/generator-express" },
+    { "path": "packages/cli" },
+    { "path": "examples" }
+  ]
+}
