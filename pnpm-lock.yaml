@@ -15,6 +15,15 @@ importers:
         specifier: ^6.0.3
         version: 6.0.3
 
+  examples:
+    dependencies:
+      '@pcra/core':
+        specifier: workspace:*
+        version: link:../packages/core
+      '@pcra/kernel':
+        specifier: workspace:*
+        version: link:../packages/kernel
+
   packages/cli:
     dependencies:
       '@pcra/core':
